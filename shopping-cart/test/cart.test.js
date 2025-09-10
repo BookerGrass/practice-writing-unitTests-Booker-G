@@ -1,28 +1,3 @@
-/*const { addItem, removeItem, getTotalItems } = require('../cart.js');
-
-
-describe("addItems", addItem(){
-
-    test("should return the cart with a new item name and quantity",
-addItem(){
-    expect(addItem(cart, "Bananas", 4)).toBe([ { item: 'Bananas', quantity: 4 } ]);
-    });
-    test("should return nothing if quantity is 0 or less",
-addItem(){
-    expect(addItem(cart, "Eggs", -1)).toBe([])
-    });
-});
-
-
-addItem(cart, "Bananas", 4);
-addItem(cart, "Milk", 1);
-addItem(cart, "Eggs", -1);
-addItem(cart, "Apples", 0);
-
-removeItem(cart, "Bananas");
-removeItem(cart, "Peppers");
-removeItem(cart, "Milk");
-*/
 
 const { addItem, removeItem, getTotalItems } = require("../cart.js");
 
